@@ -1,5 +1,5 @@
 rm -rf Coverage
-rm -rf ProjectEuler.Tests/bin/Release/net10.0/TestResults
+rm -rf ProjectEuler.Tests/bin/Release/net11.0/TestResults
 dotnet run --project ProjectEuler.Tests -c Release --coverage --coverage-output-format xml
-reportgenerator -reports:ProjectEuler.Tests/bin/Release/net10.0/TestResults/*.xml -targetdir:Coverage
+reportgenerator -reports:ProjectEuler.Tests/bin/Release/net11.0/TestResults/*.xml -targetdir:Coverage
 start Coverage/index.html
